@@ -42,7 +42,7 @@ We welcome contributions to improve the **Expense Splitting Application**. If yo
 3. **Commit** your changes and push the branch to your fork.
 4. **Create** a pull request describing your changes.
 
-- Contact us at **[sobajour13@gmail.com]**
+
 
 ---
 
