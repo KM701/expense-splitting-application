@@ -14,7 +14,7 @@ To install and run the Expense Splitting Application, follow these steps:
 
 1. **Clone the repository:**
    ```sh
-   git clone https://github.com/codehard8/expense-splitting-application.git
+   git clone https://github.com/KM701/expense-splitting-application.git
    ```
 2. **Navigate to the project directory:**
    ```sh
