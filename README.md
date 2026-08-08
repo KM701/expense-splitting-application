@@ -42,12 +42,6 @@ We welcome contributions to improve the **Expense Splitting Application**. If yo
 3. **Commit** your changes and push the branch to your fork.
 4. **Create** a pull request describing your changes.
 
-## 📜 License
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details.
-
-## 📧 Contact
-For any questions, suggestions, or issues, feel free to:
-- Open an **issue** in this repository
 - Contact us at **[sobajour13@gmail.com]**
 
 ---
